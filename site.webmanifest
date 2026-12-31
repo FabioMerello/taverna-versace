@@ -1,0 +1,16 @@
+{
+  "name": "Taverna Versace",
+  "short_name": "Taverna Vers",
+  "lang": "it",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

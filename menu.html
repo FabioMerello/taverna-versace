@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Taverna Versace | Lezzeno, Lago di Como</title>
+    <meta name="description" content="Esplora il menu di Taverna Versace a Lezzeno, Lago di Como. Piatti di cucina mediterranea e specialità di lago.">
+    <link rel="canonical" href="https://FabioMerello.github.io/taverna-versace/menu.html">
+    <meta property="og:title" content="Menu | Taverna Versace">
+    <meta property="og:description" content="Esplora il menu di Taverna Versace a Lezzeno, Lago di Como. Cucina mediterranea e specialità di lago.">
+    <meta property="og:url" content="https://FabioMerello.github.io/taverna-versace/menu.html">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigazione -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-main">Taverna Versace</span>
+                <span class="logo-sub">Lezzeno · Lago di Como</span>
+            </a>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="index.html#il-ristorante">Il Locale</a>
+                <a href="menu.html" class="active">Menu</a>
+                <a href="index.html#contatti">Contatti</a>
+                <a href="https://tavernaversace.plateform.app/welcome" target="_blank" rel="noopener" class="btn btn-nav">Prenota un Tavolo</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay">
+        <nav class="mobile-nav">
+            <a href="index.html">Home</a>
+            <a href="index.html#il-ristorante">Il Locale</a>
+            <a href="menu.html">Menu</a>
+            <a href="index.html#contatti">Contatti</a>
+            <a href="https://tavernaversace.plateform.app/welcome" target="_blank" rel="noopener" class="btn btn-primary">Prenota un Tavolo</a>
+        </nav>
+    </div>
+
+    <!-- Avviso Contenuti di Esempio -->
+    <div class="demo-notice">
+        <div class="container">
+            <p><strong>Nota:</strong> Contenuti di esempio da sostituire con quelli reali.</p>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container text-center">
+            <span class="subtitle-gold">Gastronomia del Lario</span>
+            <h1>Il Nostro Menu</h1>
+            <p>Sapori autentici, pescato di lago e tradizione mediterranea reinterpretata con eleganza.</p>
+            <div style="margin-top: 1.5rem;">
+                <a href="index.html" class="btn btn-outline btn-sm">← Torna alla Home</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section con Tab Accessibili -->
+    <section class="section menu-section">
+        <div class="container menu-container">
+            
+            <!-- Tab di Navigazione Categorie -->
+            <div class="menu-tabs" role="tablist" aria-label="Categorie Menu">
+                <button role="tab" aria-selected="true" aria-controls="cat-antipasti" id="tab-antipasti" class="menu-tab-btn active" data-category="antipasti">Antipasti</button>
+                <button role="tab" aria-selected="false" aria-controls="cat-primi" id="tab-primi" class="menu-tab-btn" data-category="primi">Primi Piatti</button>
+                <button role="tab" aria-selected="false" aria-controls="cat-secondi" id="tab-secondi" class="menu-tab-btn" data-category="secondi">Secondi Piatti</button>
+                <button role="tab" aria-selected="false" aria-controls="cat-dolci" id="tab-dolci" class="menu-tab-btn" data-category="dolci">Dolci</button>
+                <button role="tab" aria-selected="false" aria-controls="cat-bevande" id="tab-bevande" class="menu-tab-btn" data-category="bevande">Bevande</button>
+            </div>
+
+            <!-- Categoria: Antipasti -->
+            <div id="cat-antipasti" role="tabpanel" aria-labelledby="tab-antipasti" class="menu-category" data-category="antipasti">
+                <div class="category-title-wrap">
+                    <h2>Antipasti</h2>
+                    <span class="category-line"></span>
+                </div>
+                <div class="menu-items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Tartare di Coregone del Lario</h3>
+                        </div>
+                        <p>Con agrumi di Sicilia, olio EVO aromatizzato alle erbe fini e crostini di pane casereccio.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Carpaccio di Pesce Persico Marinato</h3>
+                        </div>
+                        <p>Servito con emulsione di capperi di Pantelleria, pomodorini confit e germogli freschi.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Selezione di Salumi e Formaggi Locali</h3>
+                        </div>
+                        <p>Accompagnati da miele di acacia della Val Intelvi, composte artigianali e noci.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categoria: Primi Piatti -->
+            <div id="cat-primi" role="tabpanel" aria-labelledby="tab-primi" class="menu-category" data-category="primi" style="display:none;">
+                <div class="category-title-wrap">
+                    <h2>Primi Piatti</h2>
+                    <span class="category-line"></span>
+                </div>
+                <div class="menu-items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Risotto Carnaroli mantecato al Persico</h3>
+                        </div>
+                        <p>Con burro spumoso alla salvia e delicate scaglie di formaggio locale stagionato.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Tagliolini ai Crostacei e Profumo di Limone</h3>
+                        </div>
+                        <p>Pasta fresca trafilata in bronzo, scampi freschi e scorza di limone di lago non trattato.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Ravioli ripieni di Lavarello</h3>
+                        </div>
+                        <p>Saltati con pomodorini del Vesuvio, olive taggiasche e basilico fresco.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categoria: Secondi Piatti -->
+            <div id="cat-secondi" role="tabpanel" aria-labelledby="tab-secondi" class="menu-category" data-category="secondi" style="display:none;">
+                <div class="category-title-wrap">
+                    <h2>Secondi Piatti</h2>
+                    <span class="category-line"></span>
+                </div>
+                <div class="menu-items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Filetto di Pesce Persico Dorato</h3>
+                        </div>
+                        <p>Cotto in padella con burro chiarificato, accompagnato da verdure di stagione al forno.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Trancio di Pescato del Giorno</h3>
+                        </div>
+                        <p>Al forno con patate novelle, pomodorini, origano selvatico e vino bianco.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Filetto di Manzo alla Griglia</h3>
+                        </div>
+                        <p>Con riduzione di vino rosso e contorno di stagione.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categoria: Dolci -->
+            <div id="cat-dolci" role="tabpanel" aria-labelledby="tab-dolci" class="menu-category" data-category="dolci" style="display:none;">
+                <div class="category-title-wrap">
+                    <h2>I Nostri Dolci</h2>
+                    <span class="category-line"></span>
+                </div>
+                <div class="menu-items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Tiramisù Scomposto Taverna Versace</h3>
+                        </div>
+                        <p>Con crema al mascarpone artigianale, savoiardi inzuppati nel caffè espresso e cacao amaro.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Tortino al Cioccolato Fondente</h3>
+                        </div>
+                        <p>Con cuore morbido e gelato alla vaniglia Bourbon.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categoria: Bevande -->
+            <div id="cat-bevande" role="tabpanel" aria-labelledby="tab-bevande" class="menu-category" data-category="bevande" style="display:none;">
+                <div class="category-title-wrap">
+                    <h2>Bevande &amp; Cantina</h2>
+                    <span class="category-line"></span>
+                </div>
+                <div class="menu-items-grid">
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Selezione Vini del Territorio e Nazionali</h3>
+                        </div>
+                        <p>Carta dei vini curata con etichette locali del Lago di Como, Valtellina e principali cantine italiane.</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h3>Cocktail d'Autore &amp; Aperitivi</h3>
+                        </div>
+                        <p>Drink classici e rivisitati per accompagnare il vostro aperitivo al tramonto fronte lago.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nota Allergeni -->
+            <div class="menu-allergen-note text-center">
+                <p><em>Per allergie e intolleranze, si prega di informare il personale di sala prima di ordinare.</em></p>
+            </div>
+
+            <!-- Prenotazione CTA Box -->
+            <div class="menu-cta-box text-center">
+                <h3>Vuoi gustare i nostri piatti fronte lago?</h3>
+                <p>Prenota comodamente online il tuo tavolo presso Taverna Versace.</p>
+                <a href="https://tavernaversace.plateform.app/welcome" target="_blank" rel="noopener" class="btn btn-primary">Prenota un Tavolo</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <span class="footer-logo">Taverna Versace</span>
+                <p>Ristorante, bistrò e bar sul Lago di Como. Cucina mediterranea di lago, eleganza e calore in ogni dettaglio.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Link Rapidi</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#il-ristorante">Il Locale</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="https://tavernaversace.plateform.app/welcome" target="_blank" rel="noopener">Prenotazioni</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Seguici</h4>
+                <ul>
+                    <li><a href="https://instagram.com/taverna_versace" target="_blank" rel="noopener">Instagram (@taverna_versace)</a></li>
+                    <li><a href="index.html#contatti">Contatti &amp; Dove Siamo</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2025 Taverna Versace - Lezzeno (CO) Lago di Como. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

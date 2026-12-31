@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://FabioMerello.github.io/taverna-versace/sitemap.xml
